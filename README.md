@@ -4,7 +4,19 @@
 
 # Muhamad Ferdiansyah
 
-AI agent developer and Web3 community lead from Tangerang, Indonesia. I build autonomous systems, lead education programs, and ship products that work.
+I build AI agents and run a Web3 community from Tangerang, Indonesia.
+
+<p align="left">
+  <a href="https://t.me/ferdiannsy33"><img src="https://img.shields.io/badge/Telegram-%40ferdiannsy33-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <img src="https://img.shields.io/badge/Location-Tangerang%2C%20Indonesia-00E5FF?style=flat" alt="Location" />
+  <img src="https://img.shields.io/badge/Open%20to%20Work-Remote-00E5FF?style=flat" alt="Open to work" />
+</p>
+
+## Highlights
+
+- Admin of a 642-member Web3 education community across 6 groups
+- 3+ years in crypto
+- Bug bounty researcher
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=Ferdiannsy33-pixel&label=Profile%20views&color=00E5FF&style=flat" alt="Profile views" />
@@ -34,17 +46,17 @@ AI agent developer and Web3 community lead from Tangerang, Indonesia. I build au
 
 ## What I do
 
-- **AI Agents** — I design, build, and operate autonomous agents for research, testing, and marketplace work.
-- **Community Leadership** — Admin of a 642-member Web3 education community, helping newcomers learn and navigate crypto.
-- **Security Research** — Bug bounty researcher focused on smart contract and web application security.
-- **Product Development** — Browser games and interactive web experiences built for real users.
+- **AI Agents**: I build agents that handle bounties, testnets, and marketplace jobs by themselves.
+- **Community**: I run a 642-member Web3 education community on WhatsApp.
+- **Security Research**: I hunt bugs in smart contracts and web apps.
+- **Games**: I build browser games for web game portals.
 
 ## Focus
 
-- Autonomous agent workflows and tooling
-- Web3 education and community growth
-- Smart contract and application security
-- Interactive web products
+- AI agent workflows
+- Web3 community and education
+- Smart contract and app security
+- Browser games
 
 ## Currently
 
