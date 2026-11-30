@@ -1,9 +1,28 @@
-# Muhamad Ferdiansyah (Ferdian)
+# Muhamad Ferdiansyah
 
-Crypto builder and testnet hunter.
+Crypto builder, testnet hunter, and community admin from Tangerang, Indonesia. I learn by shipping.
 
-Building now:
+## What I do
 
-- [Flop Guardian](https://github.com/ferdiannsy33-pixel/flop-guardian) — a Sprite that watches the Flop Labs testnet and alerts the moment a miner registers a model. Built for Fly.io Hacksgiving 2026.
+- **AI agents** — I build and run autonomous agents that work bounties, testnets, and marketplace jobs.
+- **Community** — Admin of a Web3 education community on WhatsApp.
+- **Content** — Creator of animated shorts.
+- **Testnets & airdrops** — Active across major testnet programs and airdrop campaigns.
 
-Find me on X: [@FTarisland](https://x.com/FTarisland)
+## Focus
+
+- Web3 community building and education
+- AI agent workflows
+- Browser games and interactive content
+- Security research
+
+## Currently
+
+- Building browser games for web game portals.
+- Growing an animated shorts channel.
+- Open to remote community, ambassador, and research roles.
+
+## Find me
+
+- X: [@FTarisland](https://x.com/FTarisland)
+- Telegram: [@ferdiannsy33](https://t.me/ferdiannsy33)
