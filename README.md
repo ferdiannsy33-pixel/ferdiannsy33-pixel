@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="banner.webp" alt="Muhamad Ferdiansyah banner" />
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00E5FF&background=0d1117&center=true&vCenter=true&width=520&lines=AI+Agent+Developer;Web3+Community+Lead;Security+Researcher;Product+Builder" alt="Typing SVG" />
 </p>
 
