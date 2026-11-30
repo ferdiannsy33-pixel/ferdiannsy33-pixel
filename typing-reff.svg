@@ -1,9 +1,9 @@
 <!-- custom typing svg, timing ikut lagu 'Thank you November' (reff), loop 40 detik -->
 <svg xmlns='http://www.w3.org/2000/svg'
     xmlns:xlink='http://www.w3.org/1999/xlink'
-    viewBox='0 0 620 50'
+    viewBox='0 0 620 120'
     style='background-color: #0d1117;'
-    width='620px' height='50px'>
+    width='620px' height='120px'>
 
     <style>
 @font-face {
@@ -14,10 +14,54 @@
   src: url(data:font/truetype;base64,AAEAAAAQAQAABAAAR0RFRgBVAEQAAAF8AAAAIkdQT1NEdEx1AAABHAAAAB5HU1VCPecrqQAABgQAAANAT1MvMoqnmVoAAALkAAAAYFNUQVR5kWzdAAABxAAAAC5jbWFwAw0D2QAAA0QAAACkZ2FzcAAAABAAAAEUAAAACGdseWbog0XgAAAJRAAADg5oZWFkEucm+wAAAfQAAAA2aGhlYQMr/Y4AAAGgAAAAJGhtdHgNwAP7AAACLAAAAFxsb2NhVl9adAAAAogAAABcbWF4cACbAoIAAAE8AAAAIG5hbWUsoUzqAAAD6AAAAhxwb3N0/58AMwAAAVwAAAAgcHJlcGgGjIUAAAEMAAAAB7gB/4WwBI0AAAEAAf//AA8AAQAAAAoAHAAcAAFERkxUAAgABAAAAAD//wAAAAAAAAABAAAALQIGAGAAeAAKAAEAAAAAAAAAAAAAAAAAAwADAAMAAAAAAAD/nAAyAAAAAQAAAAAAAAAAAAAAAAAAAAAAAQAAAAwAAAAAAAAAAgADAAEADgABABAAIAABACIAIgACAAAAAQAAB7z9fAAACWDyHfawCVAAAQAAAAAAAAAAAAAAAAAAAAEAAQABAAgAAQAAABQAAQAAABwAAndnaHQBAAAAAAIAAwAAAAIBAgGQAAACvAAAAAAAAQAAAAUAg6FlGM9fDzz1AAMH0AAAAADbCS13AAAAAN1Vrr7yHfwYCVAJYAAAAAYAAgAAAAAAAASwAFAAKQDOAKcAVwAJAIkAyQC3AIgAnQC8AIMAyQDxAPEA8QDUAHgAZQDJAAEAkwDJANMAkwCfAMkAeQAjAHsA8QB4AAD3ZAGZAZcAswAAAAAB7/2v/MsAAAHdAAAAUABsAIQApgDrAQkBSgF+AawB4QIYAkACpwLLAvEDBwMSAy0DTQOEA6gD4gQOBEIEcASxBNgE+gUQBSwFTgV0BZQFlAXZBfYGIwZfBl8GXwZuBnsG8AbwBwcABAS5AZAABQAABPQEkgAAAJIE9ASSAAACqwAyAngAAAILCAkFAAACAATgAALvEgH5+wIAIBgAAAAAQ1REQgDAACAAeQe8/XwAAAh0A+hgAACf39cAAAQdBWEAAAAgAAUAAAACAAAAAwAAABQAAwABAAAAFAAEAJAAAAAgACAABAAAACAAJwAsADsAPwBBAEkATgBTAFcAaQBuAHAAdwB5//8AAAAgACcALAA7AD8AQQBJAE4AUwBXAGEAawBvAHIAef//AAsAAf/3/+n/5v/A/7n/tf+x/67/pf+m/6f/pv+lAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAoAfgADAAEECQAAAKwA8gADAAEECQABABIA4AADAAEECQACAA4A0gADAAEECQADADYAnAADAAEECQAEACIAegADAAEECQAFABoAYAADAAEECQAGACAAQAADAAEECQAOADQADAADAAEECQEAAAwAAAADAAEECQECAA4A0gBXAGUAaQBnAGgAdABoAHQAdABwADoALwAvAHMAYwByAGkAcAB0AHMALgBzAGkAbAAuAG8AcgBnAC8ATwBGAEwARgBpAHIAYQBDAG8AZABlAC0AUgBlAGcAdQBsAGEAcgBWAGUAcgBzAGkAbwBuACAANQAuADAAMAAyAEYAaQByAGEAIABDAG8AZABlACAAUgBlAGcAdQBsAGEAcgA1AC4AMAAwADIAOwBDAFQARABCADsARgBpAHIAYQBDAG8AZABlAC0AUgBlAGcAdQBsAGEAcgBSAGUAZwB1AGwAYQByAEYAaQByAGEAIABDAG8AZABlAEMAbwBwAHkAcgBpAGcAaAB0ACAAMgAwADEANAAtADIAMAAyADAAIABUAGgAZQAgAEYAaQByAGEAIABDAG8AZABlACAAUAByAG8AagBlAGMAdAAgAEEAdQB0AGgAbwByAHMAIAAoAGgAdAB0AHAAcwA6AC8ALwBnAGkAdABoAHUAYgAuAGMAbwBtAC8AdABvAG4AcwBrAHkALwBGAGkAcgBhAEMAbwBkAGUAKQABAAAACgCgAPwABkRGTFQAimN5cmwAimdyZWsAimxhdG4AJnppbmgAinp5eXkAigBoAAZBRksgAFpBWkUgAFBDUlQgAEZLQVogADxUQVQgADJUUksgACgAAP//AAIAAAAGAAD//wACAAAABQAA//8AAgAAAAQAAP//AAIAAAADAAD//wACAAAAAgAA//8AAgAAAAEABAAAAAD//wABAAAAB2NhbHQAUGxvY2wASmxvY2wARGxvY2wAPmxvY2wAOGxvY2wAMmxvY2wALAAAAAEAAQAAAAEAAAAAAAEAAgAAAAEABAAAAAEAAwAAAAEABQAAAAQABgAKAA0AEAASAjACMAIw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) format('truetype');
 }
 </style>
+    <g>
+    <line x1='18' y1='0' x2='20' y2='12' stroke='#7FC4FF' stroke-width='1.6' stroke-linecap='round' opacity='0.38'>
+        <animateTransform attributeName='transform' type='translate' values='0,-16; 0,126' dur='1.37s' begin='-0.55s' repeatCount='indefinite' />
+    </line>
+    <line x1='51' y1='0' x2='53' y2='12' stroke='#7FC4FF' stroke-width='1.6' stroke-linecap='round' opacity='0.38'>
+        <animateTransform attributeName='transform' type='translate' values='0,-16; 0,126' dur='0.94s' begin='-0.75s' repeatCount='indefinite' />
+    </line>
+    <line x1='103' y1='0' x2='105' y2='12' stroke='#7FC4FF' stroke-width='1.6' stroke-linecap='round' opacity='0.38'>
+        <animateTransform attributeName='transform' type='translate' values='0,-16; 0,126' dur='1.19s' begin='-1.27s' repeatCount='indefinite' />
+    </line>
+    <line x1='140' y1='0' x2='142' y2='12' stroke='#7FC4FF' stroke-width='1.6' stroke-linecap='round' opacity='0.38'>
+        <animateTransform attributeName='transform' type='translate' values='0,-16; 0,126' dur='0.92s' begin='-0.61s' repeatCount='indefinite' />
+    </line>
+    <line x1='178' y1='0' x2='180' y2='12' stroke='#7FC4FF' stroke-width='1.6' stroke-linecap='round' opacity='0.38'>
+        <animateTransform attributeName='transform' type='translate' values='0,-16; 0,126' dur='1.02s' begin='-0.77s' repeatCount='indefinite' />
+    </line>
+    <line x1='219' y1='0' x2='221' y2='12' stroke='#7FC4FF' stroke-width='1.6' stroke-linecap='round' opacity='0.38'>
+        <animateTransform attributeName='transform' type='translate' values='0,-16; 0,126' dur='1.31s' begin='-0.17s' repeatCount='indefinite' />
+    </line>
+    <line x1='267' y1='0' x2='269' y2='12' stroke='#7FC4FF' stroke-width='1.6' stroke-linecap='round' opacity='0.38'>
+        <animateTransform attributeName='transform' type='translate' values='0,-16; 0,126' dur='1.22s' begin='-0.82s' repeatCount='indefinite' />
+    </line>
+    <line x1='303' y1='0' x2='305' y2='12' stroke='#7FC4FF' stroke-width='1.6' stroke-linecap='round' opacity='0.38'>
+        <animateTransform attributeName='transform' type='translate' values='0,-16; 0,126' dur='1.19s' begin='-0.56s' repeatCount='indefinite' />
+    </line>
+    <line x1='351' y1='0' x2='353' y2='12' stroke='#7FC4FF' stroke-width='1.6' stroke-linecap='round' opacity='0.38'>
+        <animateTransform attributeName='transform' type='translate' values='0,-16; 0,126' dur='0.92s' begin='-1.2s' repeatCount='indefinite' />
+    </line>
+    <line x1='395' y1='0' x2='397' y2='12' stroke='#7FC4FF' stroke-width='1.6' stroke-linecap='round' opacity='0.38'>
+        <animateTransform attributeName='transform' type='translate' values='0,-16; 0,126' dur='1.11s' begin='-0.76s' repeatCount='indefinite' />
+    </line>
+    <line x1='446' y1='0' x2='448' y2='12' stroke='#7FC4FF' stroke-width='1.6' stroke-linecap='round' opacity='0.38'>
+        <animateTransform attributeName='transform' type='translate' values='0,-16; 0,126' dur='1.05s' begin='-1.14s' repeatCount='indefinite' />
+    </line>
+    <line x1='475' y1='0' x2='477' y2='12' stroke='#7FC4FF' stroke-width='1.6' stroke-linecap='round' opacity='0.38'>
+        <animateTransform attributeName='transform' type='translate' values='0,-16; 0,126' dur='0.95s' begin='-0.8s' repeatCount='indefinite' />
+    </line>
+    <line x1='518' y1='0' x2='520' y2='12' stroke='#7FC4FF' stroke-width='1.6' stroke-linecap='round' opacity='0.38'>
+        <animateTransform attributeName='transform' type='translate' values='0,-16; 0,126' dur='1.09s' begin='-0.77s' repeatCount='indefinite' />
+    </line>
+    <line x1='556' y1='0' x2='558' y2='12' stroke='#7FC4FF' stroke-width='1.6' stroke-linecap='round' opacity='0.38'>
+        <animateTransform attributeName='transform' type='translate' values='0,-16; 0,126' dur='1.18s' begin='-0.87s' repeatCount='indefinite' />
+    </line>
+    </g>
 
     <path id='path0'>
         <animate id='d0' attributeName='d' begin='0s' dur='40s' repeatCount='indefinite' fill='remove'
-            values='m0,25 h0 ; m0,25 h0 ; m0,25 h620 ; m0,25 h620 ; m0,25 h0 ; m0,25 h0' keyTimes='0;0.125;0.17575;0.19;0.2;1' />
+            values='m0,60 h0 ; m0,60 h0 ; m0,60 h620 ; m0,60 h620 ; m0,60 h0 ; m0,60 h0' keyTimes='0;0.125;0.17575;0.19;0.2;1' />
     </path>
     <text font-family='"Fira Code", monospace' fill='#00E5FF' font-size='28'
         dominant-baseline='middle'
@@ -30,20 +74,20 @@
 
     <path id='path1'>
         <animate id='d1' attributeName='d' begin='0s' dur='40s' repeatCount='indefinite' fill='remove'
-            values='m0,25 h0 ; m0,25 h0 ; m0,25 h620 ; m0,25 h620 ; m0,25 h0 ; m0,25 h0' keyTimes='0;0.2;0.2385;0.365;0.375;1' />
+            values='m0,60 h0 ; m0,60 h0 ; m0,60 h620 ; m0,60 h620 ; m0,60 h0 ; m0,60 h0' keyTimes='0;0.2;0.24375;0.365;0.375;1' />
     </path>
     <text font-family='"Fira Code", monospace' fill='#00E5FF' font-size='28'
         dominant-baseline='middle'
         x='50%' text-anchor='middle'
         letter-spacing='normal'>
         <textPath xlink:href='#path1'>
-            to be pin&#039; these songs
+            to be playin&#039; these songs
         </textPath>
     </text>
 
     <path id='path2'>
         <animate id='d2' attributeName='d' begin='0s' dur='40s' repeatCount='indefinite' fill='remove'
-            values='m0,25 h0 ; m0,25 h0 ; m0,25 h620 ; m0,25 h620 ; m0,25 h0 ; m0,25 h0' keyTimes='0;0.375;0.41;0.415;0.425;1' />
+            values='m0,60 h0 ; m0,60 h0 ; m0,60 h620 ; m0,60 h620 ; m0,60 h0 ; m0,60 h0' keyTimes='0;0.375;0.41;0.415;0.425;1' />
     </path>
     <text font-family='"Fira Code", monospace' fill='#00E5FF' font-size='28'
         dominant-baseline='middle'
@@ -56,7 +100,7 @@
 
     <path id='path3'>
         <animate id='d3' attributeName='d' begin='0s' dur='40s' repeatCount='indefinite' fill='remove'
-            values='m0,25 h0 ; m0,25 h0 ; m0,25 h620 ; m0,25 h620 ; m0,25 h0 ; m0,25 h0' keyTimes='0;0.425;0.46175;0.54;0.55;1' />
+            values='m0,60 h0 ; m0,60 h0 ; m0,60 h620 ; m0,60 h620 ; m0,60 h0 ; m0,60 h0' keyTimes='0;0.425;0.46175;0.54;0.55;1' />
     </path>
     <text font-family='"Fira Code", monospace' fill='#00E5FF' font-size='28'
         dominant-baseline='middle'
@@ -69,7 +113,7 @@
 
     <path id='path4'>
         <animate id='d4' attributeName='d' begin='0s' dur='40s' repeatCount='indefinite' fill='remove'
-            values='m0,25 h0 ; m0,25 h0 ; m0,25 h620 ; m0,25 h620 ; m0,25 h0 ; m0,25 h0' keyTimes='0;0.55;0.5815;0.665;0.675;1' />
+            values='m0,60 h0 ; m0,60 h0 ; m0,60 h620 ; m0,60 h620 ; m0,60 h0 ; m0,60 h0' keyTimes='0;0.55;0.5815;0.665;0.675;1' />
     </path>
     <text font-family='"Fira Code", monospace' fill='#00E5FF' font-size='28'
         dominant-baseline='middle'
@@ -82,7 +126,7 @@
 
     <path id='path5'>
         <animate id='d5' attributeName='d' begin='0s' dur='40s' repeatCount='indefinite' fill='remove'
-            values='m0,25 h0 ; m0,25 h0 ; m0,25 h620 ; m0,25 h620 ; m0,25 h0 ; m0,25 h0' keyTimes='0;0.675;0.7205;0.765;0.775;1' />
+            values='m0,60 h0 ; m0,60 h0 ; m0,60 h620 ; m0,60 h620 ; m0,60 h0 ; m0,60 h0' keyTimes='0;0.675;0.7205;0.765;0.775;1' />
     </path>
     <text font-family='"Fira Code", monospace' fill='#00E5FF' font-size='28'
         dominant-baseline='middle'
@@ -95,7 +139,7 @@
 
     <path id='path6'>
         <animate id='d6' attributeName='d' begin='0s' dur='40s' repeatCount='indefinite' fill='remove'
-            values='m0,25 h0 ; m0,25 h0 ; m0,25 h620 ; m0,25 h620 ; m0,25 h0 ; m0,25 h0' keyTimes='0;0.775;0.8135;0.84;0.85;1' />
+            values='m0,60 h0 ; m0,60 h0 ; m0,60 h620 ; m0,60 h620 ; m0,60 h0 ; m0,60 h0' keyTimes='0;0.775;0.8135;0.84;0.85;1' />
     </path>
     <text font-family='"Fira Code", monospace' fill='#00E5FF' font-size='28'
         dominant-baseline='middle'
@@ -108,7 +152,7 @@
 
     <path id='path7'>
         <animate id='d7' attributeName='d' begin='0s' dur='40s' repeatCount='indefinite' fill='remove'
-            values='m0,25 h0 ; m0,25 h0 ; m0,25 h620 ; m0,25 h620 ; m0,25 h0 ; m0,25 h0' keyTimes='0;0.85;0.899;0.98;0.99;1' />
+            values='m0,60 h0 ; m0,60 h0 ; m0,60 h620 ; m0,60 h620 ; m0,60 h0 ; m0,60 h0' keyTimes='0;0.85;0.899;0.98;0.99;1' />
     </path>
     <text font-family='"Fira Code", monospace' fill='#00E5FF' font-size='28'
         dominant-baseline='middle'
