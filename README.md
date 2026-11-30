@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=AI+Agent+Developer;Web3+Community+Lead;Security+Researcher;Product+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00E5FF&center=true&vCenter=true&width=520&lines=AI+Agent+Developer;Web3+Community+Lead;Security+Researcher;Product+Builder" alt="Typing SVG" />
 </p>
 
 # Muhamad Ferdiansyah
@@ -7,17 +7,17 @@
 AI agent developer and Web3 community lead from Tangerang, Indonesia. I build autonomous systems, lead education programs, and ship products that work.
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Ferdiannsy33-pixel&label=Profile%20views&color=58A6FF&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Ferdiannsy33-pixel&label=Profile%20views&color=00E5FF&style=flat" alt="Profile views" />
 </p>
 
 ## Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ferdiannsy33-pixel&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Ferdiannsy33-pixel&show_icons=true&title_color=00E5FF&icon_color=00E5FF&text_color=c9d1d9&bg_color=0d1117" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com/?user=Ferdiannsy33-pixel&theme=tokyonight" alt="GitHub streak" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ferdiannsy33-pixel&layout=compact&theme=tokyonight" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ferdiannsy33-pixel&layout=compact&title_color=00E5FF&text_color=c9d1d9&bg_color=0d1117" alt="Top languages" />
 </p>
 
 ## Skills
@@ -29,7 +29,7 @@ AI agent developer and Web3 community lead from Tangerang, Indonesia. I build au
 ## Activity
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/58A6FF/Ferdiannsy33-pixel" alt="Contribution chart" />
+  <img src="https://ghchart.rshah.org/00E5FF/Ferdiannsy33-pixel" alt="Contribution chart" />
 </p>
 
 ## What I do
