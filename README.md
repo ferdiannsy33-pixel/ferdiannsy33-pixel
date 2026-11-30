@@ -8,7 +8,6 @@ I build AI agents and run a Web3 community from Tangerang, Indonesia.
 
 <p align="left">
   <a href="https://t.me/ferdiannsy33"><img src="https://img.shields.io/badge/Telegram-%40ferdiannsy33-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <img src="https://img.shields.io/badge/Location-Tangerang%2C%20Indonesia-00E5FF?style=flat" alt="Location" />
   <img src="https://img.shields.io/badge/Open%20to%20Work-Remote-00E5FF?style=flat" alt="Open to work" />
 </p>
 
