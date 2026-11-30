@@ -42,6 +42,9 @@ I build AI agents and run a Web3 community from Tangerang, Indonesia.
 <p align="center">
   <img src="https://ghchart.rshah.org/00E5FF/Ferdiannsy33-pixel" alt="Contribution chart" />
 </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ferdiannsy33-pixel/ferdiannsy33-pixel/output/github-snake-dark.svg" alt="Snake animation" />
+</p>
 
 ## What I do
 
