@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=I+build+AI+agents;Crypto+builder;Testnet+hunter;Community+admin" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=AI+Agent+Developer;Web3+Community+Lead;Security+Researcher;Product+Builder" alt="Typing SVG" />
 </p>
 
 # Muhamad Ferdiansyah
 
-Crypto builder, testnet hunter, and community admin from Tangerang, Indonesia. I learn by shipping.
+AI agent developer and Web3 community lead from Tangerang, Indonesia. I build autonomous systems, lead education programs, and ship products that work.
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=Ferdiannsy33-pixel&label=Profile%20views&color=58A6FF&style=flat" alt="Profile views" />
@@ -34,22 +34,22 @@ Crypto builder, testnet hunter, and community admin from Tangerang, Indonesia. I
 
 ## What I do
 
-- **AI agents** — I build and run autonomous agents that work bounties, testnets, and marketplace jobs.
-- **Community** — Admin of a Web3 education community on WhatsApp.
-- **Content** — Creator of animated shorts.
-- **Testnets & airdrops** — Active across major testnet programs and airdrop campaigns.
+- **AI Agents** — I design, build, and operate autonomous agents for research, testing, and marketplace work.
+- **Community Leadership** — Admin of a 642-member Web3 education community, helping newcomers learn and navigate crypto.
+- **Security Research** — Bug bounty researcher focused on smart contract and web application security.
+- **Product Development** — Browser games and interactive web experiences built for real users.
 
 ## Focus
 
-- Web3 community building and education
-- AI agent workflows
-- Browser games and interactive content
-- Security research
+- Autonomous agent workflows and tooling
+- Web3 education and community growth
+- Smart contract and application security
+- Interactive web products
 
 ## Currently
 
 - Building browser games for web game portals.
-- Growing an animated shorts channel.
+- Growing a Web3 education community.
 - Open to remote community, ambassador, and research roles.
 
 ## Find me
