@@ -68,6 +68,17 @@ I build AI agents and run a Web3 community from Tangerang, Indonesia.
 - Growing a 642-member Web3 education community.
 - Open to remote community, ambassador, and research roles.
 
+## In code
+
+```python
+def fer():
+    while True:
+        build_ai_agents()
+        grow_community()
+        hunt_bugs()
+        learn_something_new()
+```
+
 ## Find me
 
 - Telegram: [@ferdiannsy33](https://t.me/ferdiannsy33)
