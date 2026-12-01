@@ -13,6 +13,8 @@ I build AI agents and run a Web3 community from Tangerang, Indonesia.
 <p align="left">
   <a href="https://t.me/ferdiannsy33"><img src="https://img.shields.io/badge/Telegram-%40ferdiannsy33-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <img src="https://img.shields.io/badge/Open%20to%20Work-Remote-00E5FF?style=flat" alt="Open to work" />
+  <img src="https://komarev.com/ghpvc/?username=Ferdiannsy33-pixel&label=Profile%20views&color=00E5FF&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/last-commit/Ferdiannsy33-pixel/ferdiannsy33-pixel?style=flat&color=00E5FF&label=profile%20updated" alt="Profile updated" />
 </p>
 
 ## Highlights
@@ -21,18 +23,14 @@ I build AI agents and run a Web3 community from Tangerang, Indonesia.
 - 3+ years in crypto
 - Bug bounty researcher
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Ferdiannsy33-pixel&label=Profile%20views&color=00E5FF&style=flat" alt="Profile views" />
-</p>
-
 ## Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ferdiannsy33-pixel&show_icons=true&title_color=00E5FF&icon_color=00E5FF&text_color=c9d1d9&bg_color=0d1117" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Ferdiannsy33-pixel&show_icons=true&title_color=00E5FF&icon_color=00E5FF&text_color=c9d1d9&bg_color=0d1117" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com/?user=Ferdiannsy33-pixel&theme=tokyonight" alt="GitHub streak" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ferdiannsy33-pixel&layout=compact&title_color=00E5FF&text_color=c9d1d9&bg_color=0d1117" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ferdiannsy33-pixel&layout=compact&title_color=00E5FF&text_color=c9d1d9&bg_color=0d1117" alt="Top languages" />
 </p>
 
 ## Skills
@@ -53,19 +51,12 @@ I build AI agents and run a Web3 community from Tangerang, Indonesia.
 ## What I do
 
 - **AI Agents**: I build agents that handle bounties, testnets, and marketplace jobs by themselves.
-- **Community**: I run a 642-member Web3 education community on WhatsApp.
+- **Community**: I run a Web3 education community on WhatsApp.
 - **Security Research**: I hunt bugs in smart contracts and web apps.
-
-## Focus
-
-- AI agent workflows
-- Web3 community and education
-- Smart contract and app security
 
 ## Currently
 
 - Building AI agents that work on their own.
-- Growing a 642-member Web3 education community.
 - Open to remote community, ambassador, and research roles.
 
 ## In code
@@ -78,7 +69,3 @@ def fer():
         hunt_bugs()
         learn_something_new()
 ```
-
-## Find me
-
-- Telegram: [@ferdiannsy33](https://t.me/ferdiannsy33)
