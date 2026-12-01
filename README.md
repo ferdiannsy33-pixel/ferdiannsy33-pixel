@@ -55,19 +55,17 @@ I build AI agents and run a Web3 community from Tangerang, Indonesia.
 - **AI Agents**: I build agents that handle bounties, testnets, and marketplace jobs by themselves.
 - **Community**: I run a 642-member Web3 education community on WhatsApp.
 - **Security Research**: I hunt bugs in smart contracts and web apps.
-- **Games**: I build browser games for web game portals.
 
 ## Focus
 
 - AI agent workflows
 - Web3 community and education
 - Smart contract and app security
-- Browser games
 
 ## Currently
 
-- Building browser games for web game portals.
-- Growing a Web3 education community.
+- Building AI agents that work on their own.
+- Growing a 642-member Web3 education community.
 - Open to remote community, ambassador, and research roles.
 
 ## Find me
