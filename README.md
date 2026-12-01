@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="typing-reff.svg" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00E5FF&background=0d1117&center=true&vCenter=true&width=620&lines=Building+agents+that+never+sleep;642-member+Web3+community+%F0%9F%8E%86" alt="Typing SVG" />
 </p>
 
 # Muhamad Ferdiansyah
