@@ -15,7 +15,7 @@ I build AI agents and run a Web3 community from Tangerang, Indonesia.
 
 ## Highlights
 
-- Admin of a 642-member Web3 education community across 6 groups
+- Admin of a 642-member Web3 education community
 - 3+ years in crypto
 - Bug bounty researcher
 
