@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00E5FF&background=0d1117&center=true&vCenter=true&width=900&lines=kapan+inun+jp+lagi%2C+tuntung+pecah+selayar" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00E5FF&background=0d1117&center=true&vCenter=true&width=620&lines=Love+Yourself" alt="Typing SVG" />
 </p>
 
 # Muhamad Ferdiansyah
